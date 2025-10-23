@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Website Design</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #004aad;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #033b8e;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background-color: #005fff;
+        }
+
+        section {
+            padding: 40px;
+            background: white;
+            margin: 20px auto;
+            max-width: 900px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #004aad;
+        }
+
+        footer {
+            background-color: #004aad;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>VPS COMPUTER Begusarai</h1>
+		    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#admin">Admin Detail</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <section id="home">
+        <h2>🏠 Home</h2>
+        <p>Yahan aap apni website ke baare mein thoda introduction likh sakte hain. 
+        Yeh home page hai jahan aap visitors ko welcome karte hain.</p>
+    </section>
+
+    <section id="admin">
+        <h2>👨‍💼 Admin Detail</h2>
+        <p><strong>Admin Name:</strong> Rajesh Kumar</p>
+        <p><strong>Email:</strong> admin@example.com</p>
+        <p><strong>Role:</strong> Website Manager</p>
+    </section>
+
+    <section id="contact">
+        <h2>📞 Contact Us</h2>
+        <p>Aap humse sampark kar sakte hain:</p>
+        <ul>
+            <li>📧 Email: support@example.com</li>
+            <li>📱 Phone: +91 98765 43210</li>
+            <li>🏠 Address: 123 Main Street, New Delhi, India</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 My Website | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
